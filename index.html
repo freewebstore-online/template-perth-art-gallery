@@ -1,0 +1,1131 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Perth Art Gallery | Contemporary Australian Art</title>
+    <meta
+      name="description"
+      content="Modern Australian art gallery and private art advisory studio based in Perth, Western Australia."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: ['selector', '.theme-toggle:checked ~ .theme-wrapper'],
+        theme: {
+          extend: {
+            colors: {
+              gallery: {
+                white: "#faf9f6",
+                sand: "#e6dfd8",
+                charcoal: "#2c2c2c",
+                terracotta: "#b85c38",
+                eucalyptus: "#7a8b76",
+                black: "#111111",
+                deep: "#1a1a1a",
+                ivory: "#f3f0ea",
+                gold: "#c4a77d",
+                olive: "#4a5d4e",
+              },
+            },
+            fontFamily: {
+              serif: ['"Playfair Display"', "serif"],
+              sans: ['"Inter"', "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="font-sans antialiased overflow-x-hidden relative">
+    <input type="checkbox" id="theme-toggle" class="theme-toggle sr-only" />
+    <div class="theme-wrapper">
+      <div class="min-h-screen w-full bg-gallery-white text-gallery-charcoal dark:bg-gallery-black dark:text-gallery-ivory selection:bg-gallery-terracotta/20 dark:selection:bg-gallery-gold/30 transition-colors duration-500 relative">
+    <!-- Abstract Background Blobs for Artistic Feel -->
+    <div
+      class="absolute top-0 right-0 w-[600px] h-[600px] bg-gallery-terracotta/5 dark:bg-gallery-gold/5 rounded-full blur-[120px] pointer-events-none -translate-y-1/2 translate-x-1/3"
+    ></div>
+    <div
+      class="absolute top-[40%] left-0 w-[500px] h-[500px] bg-gallery-eucalyptus/5 dark:bg-gallery-olive/10 rounded-full blur-[100px] pointer-events-none -translate-x-1/2"
+    ></div>
+
+    <!-- Header -->
+    <header
+      class="fixed w-full top-0 z-50 bg-gallery-white/80 dark:bg-gallery-black/80 backdrop-blur-xl border-b border-gallery-charcoal/5 dark:border-gallery-ivory/5 transition-colors"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+          <!-- Logo & Tagline -->
+          <a href="#" class="flex flex-col group">
+            <span class="font-serif text-2xl tracking-wide"
+              >Perth Art Gallery</span
+            >
+            <span
+              class="text-[0.65rem] uppercase tracking-[0.2em] text-gallery-eucalyptus dark:text-gallery-gold mt-1 group-hover:opacity-80 transition-opacity"
+              >Contemporary Australian Art</span
+            >
+          </a>
+
+          <!-- Desktop Nav -->
+          <nav class="hidden lg:flex items-center space-x-10">
+            <a
+              href="#collection"
+              class="text-sm font-medium hover:text-gallery-terracotta dark:hover:text-gallery-gold transition-colors"
+              >Collection</a
+            >
+            <a
+              href="#artists"
+              class="text-sm font-medium hover:text-gallery-terracotta dark:hover:text-gallery-gold transition-colors"
+              >Artists</a
+            >
+            <a
+              href="#exhibitions"
+              class="text-sm font-medium hover:text-gallery-terracotta dark:hover:text-gallery-gold transition-colors"
+              >Exhibitions</a
+            >
+            <a
+              href="#advisory"
+              class="text-sm font-medium hover:text-gallery-terracotta dark:hover:text-gallery-gold transition-colors"
+              >Advisory</a
+            >
+            <a
+              href="#visit"
+              class="text-sm font-medium hover:text-gallery-terracotta dark:hover:text-gallery-gold transition-colors"
+              >Visit</a
+            >
+          </nav>
+
+          <!-- Right Actions -->
+          <div class="hidden lg:flex items-center space-x-6">
+            <!-- Dark/Light Mode Toggle -->
+            <label
+              for="theme-toggle"
+              class="cursor-pointer p-2 opacity-60 hover:opacity-100 transition-opacity"
+              aria-label="Toggle Dark Mode"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-5 w-5 dark:hidden"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.5"
+                  d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"
+                />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-5 w-5 hidden dark:block text-gallery-gold"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.5"
+                  d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"
+                />
+              </svg>
+            </label>
+            <a
+              href="#visit"
+              class="border border-gallery-charcoal dark:border-gallery-ivory px-6 py-2.5 text-sm font-medium hover:bg-gallery-charcoal hover:text-gallery-white dark:hover:bg-gallery-ivory dark:hover:text-gallery-black transition-colors"
+              >Private Viewing</a
+            >
+          </div>
+
+          <!-- Mobile Menu Toggle using Peer Checkbox -->
+          <div class="lg:hidden flex items-center space-x-4">
+            <label
+              for="theme-toggle"
+              class="cursor-pointer p-1 opacity-60"
+              aria-label="Toggle Dark Mode"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-5 w-5 dark:hidden"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.5"
+                  d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"
+                />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-5 w-5 hidden dark:block text-gallery-gold"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.5"
+                  d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"
+                />
+              </svg>
+            </label>
+            <label for="mobile-menu" class="cursor-pointer p-2 -mr-2">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-6 w-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.5"
+                  d="M4 6h16M4 12h16M4 18h16"
+                />
+              </svg>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown -->
+      <input type="checkbox" id="mobile-menu" class="peer hidden" />
+      <div
+        class="hidden peer-checked:block absolute top-20 left-0 w-full bg-gallery-white dark:bg-gallery-deep border-b border-gallery-charcoal/10 dark:border-gallery-ivory/10 lg:hidden shadow-2xl"
+      >
+        <div class="px-4 pt-4 pb-8 space-y-4 flex flex-col">
+          <a
+            href="#collection"
+            onclick="document.getElementById('mobile-menu').checked = false"
+            class="block py-3 text-lg font-serif border-b border-gallery-charcoal/5 dark:border-gallery-ivory/5"
+            >Collection</a
+          >
+          <a
+            href="#artists"
+            onclick="document.getElementById('mobile-menu').checked = false"
+            class="block py-3 text-lg font-serif border-b border-gallery-charcoal/5 dark:border-gallery-ivory/5"
+            >Artists</a
+          >
+          <a
+            href="#exhibitions"
+            onclick="document.getElementById('mobile-menu').checked = false"
+            class="block py-3 text-lg font-serif border-b border-gallery-charcoal/5 dark:border-gallery-ivory/5"
+            >Exhibitions</a
+          >
+          <a
+            href="#advisory"
+            onclick="document.getElementById('mobile-menu').checked = false"
+            class="block py-3 text-lg font-serif border-b border-gallery-charcoal/5 dark:border-gallery-ivory/5"
+            >Advisory</a
+          >
+          <a
+            href="#visit"
+            onclick="document.getElementById('mobile-menu').checked = false"
+            class="block py-3 text-lg font-serif border-b border-gallery-charcoal/5 dark:border-gallery-ivory/5"
+            >Visit</a
+          >
+          <a
+            href="#visit"
+            onclick="document.getElementById('mobile-menu').checked = false"
+            class="inline-block mt-4 text-center bg-gallery-charcoal text-gallery-white dark:bg-gallery-ivory dark:text-gallery-black px-6 py-4 text-sm font-medium uppercase tracking-widest"
+            >Book Private Viewing</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-[90vh] flex items-center pt-20">
+      <div class="absolute inset-0 z-0">
+        <img
+          src="https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?q=80&w=2070&auto=format&fit=crop"
+          alt="Interior of a modern contemporary art gallery with large paintings"
+          class="w-full h-full object-cover"
+        />
+        <div
+          class="absolute inset-0 bg-gradient-to-r from-gallery-white/95 via-gallery-white/80 to-transparent dark:from-gallery-black/95 dark:via-gallery-black/80"
+        ></div>
+      </div>
+
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full grid lg:grid-cols-2 gap-12 items-center"
+      >
+        <div class="max-w-2xl">
+          <p
+            class="text-sm uppercase tracking-[0.25em] text-gallery-terracotta dark:text-gallery-gold mb-6 font-medium"
+          >
+            Perth, Western Australia
+          </p>
+          <h1
+            class="text-5xl sm:text-6xl md:text-7xl font-serif leading-[1.1] mb-8"
+          >
+            Contemporary Australian Art, Curated in the Heart of Perth
+          </h1>
+          <p
+            class="text-lg md:text-xl font-light leading-relaxed mb-10 opacity-90 max-w-xl"
+          >
+            Discover original works, private exhibitions, emerging Western
+            Australian artists, and collector advisory services in a refined
+            digital gallery experience.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a
+              href="#collection"
+              class="bg-gallery-charcoal text-gallery-white dark:bg-gallery-ivory dark:text-gallery-black px-8 py-4 text-sm font-medium uppercase tracking-widest text-center hover:opacity-90 transition-opacity"
+              >View Collection</a
+            >
+            <a
+              href="#visit"
+              class="border border-gallery-charcoal dark:border-gallery-ivory bg-transparent px-8 py-4 text-sm font-medium uppercase tracking-widest text-center hover:bg-gallery-charcoal hover:text-gallery-white dark:hover:bg-gallery-ivory dark:hover:text-gallery-black transition-colors"
+              >Book Private Viewing</a
+            >
+          </div>
+        </div>
+
+        <!-- Floating Stats Card (Hidden on small screens for cleaner hero) -->
+        <div class="hidden lg:block relative h-full">
+          <div
+            class="absolute top-1/2 right-0 transform -translate-y-1/2 bg-gallery-white/80 dark:bg-gallery-deep/80 backdrop-blur-xl p-10 border border-gallery-charcoal/10 dark:border-gallery-ivory/10 w-80 shadow-2xl"
+          >
+            <div class="space-y-8">
+              <div>
+                <p
+                  class="text-xs uppercase tracking-widest opacity-70 mb-2"
+                >
+                  Featured Artwork
+                </p>
+                <p
+                  class="font-serif text-3xl mb-1 text-gallery-terracotta dark:text-gallery-gold leading-tight"
+                >
+                  The Guardian of Light
+                </p>
+              </div>
+              <div
+                class="w-12 h-px bg-gallery-charcoal/20 dark:bg-gallery-ivory/20"
+              ></div>
+              <div>
+                <p class="font-serif text-xl mb-1">Oil on Canvas</p>
+                <p class="text-xs uppercase tracking-widest opacity-70 leading-relaxed">
+                  120 &times; 90 cm<br />2026 Collection
+                </p>
+              </div>
+              <div
+                class="w-12 h-px bg-gallery-charcoal/20 dark:bg-gallery-ivory/20"
+              ></div>
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-widest text-gallery-eucalyptus dark:text-gallery-olive">
+                  Available for Viewing
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Collection -->
+    <section id="collection" class="py-24 md:py-32">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6"
+        >
+          <div class="max-w-xl">
+            <h2 class="text-4xl md:text-5xl font-serif mb-4">
+              Curated Collection
+            </h2>
+            <p class="opacity-80 font-light text-lg">
+              A meticulous selection of contemporary works currently available
+              for private acquisition.
+            </p>
+          </div>
+          <a
+            href="#"
+            class="text-sm font-medium uppercase tracking-widest border-b border-gallery-charcoal dark:border-gallery-ivory pb-1 hover:text-gallery-terracotta dark:hover:text-gallery-gold transition-colors"
+            >Explore All Works &rarr;</a
+          >
+        </div>
+
+        <!-- Asymmetrical Grid -->
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16"
+        >
+          <!-- Artwork 1 -->
+          <div class="group cursor-pointer">
+            <div
+              class="overflow-hidden bg-gallery-sand dark:bg-gallery-deep aspect-[4/5] relative mb-6"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?q=80&w=1958&auto=format&fit=crop"
+                alt="Abstract acrylic painting featuring ocean blue tones"
+                class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+              />
+              <div
+                class="absolute top-4 right-4 px-3 py-1 bg-gallery-white/90 dark:bg-gallery-black/90 backdrop-blur-sm text-[0.65rem] uppercase tracking-[0.2em]"
+              >
+                Available
+              </div>
+            </div>
+            <div>
+              <h3
+                class="font-serif text-2xl mb-1 group-hover:text-gallery-terracotta dark:group-hover:text-gallery-gold transition-colors"
+              >
+                Ocean Memory
+              </h3>
+              <p
+                class="text-sm font-medium uppercase tracking-widest text-gallery-eucalyptus dark:text-gallery-olive mb-3"
+              >
+                Amelia Hart
+              </p>
+              <p class="text-sm opacity-70 font-light">
+                Acrylic on Canvas &mdash; 120 x 150 cm
+              </p>
+            </div>
+          </div>
+
+          <!-- Artwork 2 (Offset) -->
+          <div class="group cursor-pointer md:translate-y-12">
+            <div
+              class="overflow-hidden bg-gallery-sand dark:bg-gallery-deep aspect-[4/5] relative mb-6"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1605721911519-3dfeb3be25e7?q=80&w=1935&auto=format&fit=crop"
+                alt="Textured mixed media artwork in terracotta and earth tones"
+                class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+              />
+              <div
+                class="absolute top-4 right-4 px-3 py-1 bg-gallery-white/90 dark:bg-gallery-black/90 backdrop-blur-sm text-[0.65rem] uppercase tracking-[0.2em]"
+              >
+                On Hold
+              </div>
+            </div>
+            <div>
+              <h3
+                class="font-serif text-2xl mb-1 group-hover:text-gallery-terracotta dark:group-hover:text-gallery-gold transition-colors"
+              >
+                Red Earth Stillness
+              </h3>
+              <p
+                class="text-sm font-medium uppercase tracking-widest text-gallery-eucalyptus dark:text-gallery-olive mb-3"
+              >
+                Daniel Yarran
+              </p>
+              <p class="text-sm opacity-70 font-light">
+                Mixed Media &mdash; 90 x 90 cm
+              </p>
+            </div>
+          </div>
+
+          <!-- Artwork 3 -->
+          <div class="group cursor-pointer">
+            <div
+              class="overflow-hidden bg-gallery-sand dark:bg-gallery-deep aspect-[4/5] relative mb-6"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1578301978018-3005759f48f7?q=80&w=1945&auto=format&fit=crop"
+                alt="Oil painting of abstract light reflections on water"
+                class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+              />
+              <div
+                class="absolute top-4 right-4 px-3 py-1 bg-gallery-white/90 dark:bg-gallery-black/90 backdrop-blur-sm text-[0.65rem] uppercase tracking-[0.2em]"
+              >
+                Available
+              </div>
+            </div>
+            <div>
+              <h3
+                class="font-serif text-2xl mb-1 group-hover:text-gallery-terracotta dark:group-hover:text-gallery-gold transition-colors"
+              >
+                Swan River Light
+              </h3>
+              <p
+                class="text-sm font-medium uppercase tracking-widest text-gallery-eucalyptus dark:text-gallery-olive mb-3"
+              >
+                Sienna Ward
+              </p>
+              <p class="text-sm opacity-70 font-light">
+                Oil Painting &mdash; 100 x 140 cm
+              </p>
+            </div>
+          </div>
+
+          <!-- Artwork 4 (Offset on Desktop) -->
+          <div class="group cursor-pointer lg:translate-y-12">
+            <div
+              class="overflow-hidden bg-gallery-sand dark:bg-gallery-deep aspect-[4/5] relative mb-6"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?q=80&w=1925&auto=format&fit=crop"
+                alt="Contemporary aboriginal inspired dot painting"
+                class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+              />
+              <div
+                class="absolute top-4 right-4 px-3 py-1 bg-gallery-white/90 dark:bg-gallery-black/90 backdrop-blur-sm text-[0.65rem] uppercase tracking-[0.2em]"
+              >
+                Available
+              </div>
+            </div>
+            <div>
+              <h3
+                class="font-serif text-2xl mb-1 group-hover:text-gallery-terracotta dark:group-hover:text-gallery-gold transition-colors"
+              >
+                Desert Bloom
+              </h3>
+              <p
+                class="text-sm font-medium uppercase tracking-widest text-gallery-eucalyptus dark:text-gallery-olive mb-3"
+              >
+                Daniel Yarran
+              </p>
+              <p class="text-sm opacity-70 font-light">
+                Contemporary Aboriginal Inspired &mdash; 150 x 150 cm
+              </p>
+            </div>
+          </div>
+
+          <!-- Artwork 5 (Offset on Tablet) -->
+          <div class="group cursor-pointer md:translate-y-12 lg:translate-y-0">
+            <div
+              class="overflow-hidden bg-gallery-sand dark:bg-gallery-deep aspect-[4/5] relative mb-6"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?q=80&w=1974&auto=format&fit=crop"
+                alt="Fine art photography of an evening landscape"
+                class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+              />
+              <div
+                class="absolute top-4 right-4 px-3 py-1 bg-gallery-white/90 dark:bg-gallery-black/90 backdrop-blur-sm text-[0.65rem] uppercase tracking-[0.2em]"
+              >
+                Sold
+              </div>
+            </div>
+            <div>
+              <h3
+                class="font-serif text-2xl mb-1 group-hover:text-gallery-terracotta dark:group-hover:text-gallery-gold transition-colors"
+              >
+                Fremantle Evening
+              </h3>
+              <p
+                class="text-sm font-medium uppercase tracking-widest text-gallery-eucalyptus dark:text-gallery-olive mb-3"
+              >
+                Noah Bennett
+              </p>
+              <p class="text-sm opacity-70 font-light">
+                Fine Art Photography &mdash; 80 x 120 cm
+              </p>
+            </div>
+          </div>
+
+          <!-- Artwork 6 (Offset on all) -->
+          <div class="group cursor-pointer md:translate-y-12">
+            <div
+              class="overflow-hidden bg-gallery-sand dark:bg-gallery-deep aspect-[4/5] relative mb-6"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1549490349-8643362247b5?q=80&w=1974&auto=format&fit=crop"
+                alt="Abstract landscape painting with deep greens and shadows"
+                class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+              />
+              <div
+                class="absolute top-4 right-4 px-3 py-1 bg-gallery-white/90 dark:bg-gallery-black/90 backdrop-blur-sm text-[0.65rem] uppercase tracking-[0.2em]"
+              >
+                Available
+              </div>
+            </div>
+            <div>
+              <h3
+                class="font-serif text-2xl mb-1 group-hover:text-gallery-terracotta dark:group-hover:text-gallery-gold transition-colors"
+              >
+                Eucalyptus Shadow
+              </h3>
+              <p
+                class="text-sm font-medium uppercase tracking-widest text-gallery-eucalyptus dark:text-gallery-olive mb-3"
+              >
+                Amelia Hart
+              </p>
+              <p class="text-sm opacity-70 font-light">
+                Abstract Landscape &mdash; 110 x 160 cm
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Current Exhibition -->
+    <section
+      id="exhibitions"
+      class="py-24 md:py-32 bg-gallery-sand dark:bg-gallery-deep"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+          <div class="order-2 lg:order-1 relative">
+            <img
+              src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?q=80&w=1936&auto=format&fit=crop"
+              alt="Exhibition view showing abstract light and landscape art"
+              class="w-full aspect-[4/5] md:aspect-square object-cover shadow-2xl"
+            />
+            <div
+              class="absolute -bottom-6 right-4 md:-bottom-8 md:-left-8 bg-gallery-white dark:bg-gallery-black p-6 md:p-8 shadow-xl border border-gallery-charcoal/5 dark:border-gallery-ivory/5 max-w-[280px]"
+            >
+              <p class="text-[0.65rem] uppercase tracking-[0.2em] text-gallery-eucalyptus dark:text-gallery-gold mb-2">Featured Work</p>
+              <p class="font-serif text-2xl mb-1">Dusk Horizon</p>
+              <p class="font-light text-sm opacity-80 mb-4">Elena Woods, 2025</p>
+              <p class="text-[0.65rem] uppercase tracking-[0.1em] opacity-60">Oil on Canvas &middot; Available</p>
+            </div>
+          </div>
+          <div class="order-1 lg:order-2 lg:pl-4">
+            <p
+              class="text-sm uppercase tracking-[0.25em] text-gallery-terracotta dark:text-gallery-gold mb-6 font-medium"
+            >
+              Current Exhibition
+            </p>
+            <h2 class="text-4xl md:text-5xl lg:text-6xl font-serif mb-8 leading-tight">
+              Light, Land & Memory
+            </h2>
+            <p class="text-lg md:text-xl opacity-80 font-light leading-relaxed mb-12">
+              A contemporary exhibition exploring Western Australia’s
+              landscapes, coastlines, cultural memory, and changing light
+              through painting, photography, and mixed media.
+            </p>
+
+            <div
+              class="space-y-8 mb-12 border-l border-gallery-charcoal/20 dark:border-gallery-ivory/20 pl-6 lg:pl-8 py-2"
+            >
+              <div>
+                <p class="text-xs uppercase tracking-widest opacity-60 mb-2">
+                  Dates
+                </p>
+                <p class="font-serif text-2xl">14 July &ndash; 30 August 2026</p>
+              </div>
+              <div>
+                <p class="text-xs uppercase tracking-widest opacity-60 mb-2">
+                  Opening Night
+                </p>
+                <p class="font-serif text-2xl">Friday 14 July, 6:00 PM</p>
+              </div>
+              <div>
+                <p class="text-xs uppercase tracking-widest opacity-60 mb-2">
+                  Curator Note
+                </p>
+                <p class="font-light text-lg opacity-90 italic">
+                  "An invitation to witness the silent histories held within the
+                  Australian terrain."
+                </p>
+              </div>
+            </div>
+
+            <a
+              href="#visit"
+              class="inline-block border border-gallery-charcoal dark:border-gallery-ivory bg-gallery-charcoal text-gallery-white dark:bg-gallery-ivory dark:text-gallery-black px-8 py-4 text-sm font-medium uppercase tracking-widest hover:bg-transparent hover:text-gallery-charcoal dark:hover:bg-transparent dark:hover:text-gallery-ivory transition-colors"
+              >RSVP to Opening</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Artists -->
+    <section id="artists" class="py-24 md:py-32">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-20">
+          <h2 class="text-4xl md:text-5xl font-serif mb-6">Featured Artists</h2>
+          <p class="opacity-80 font-light text-lg">
+            Representing established and emerging voices shaping the dialogue of
+            contemporary Australian art.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+          <!-- Artist 1 -->
+          <div class="text-center group cursor-pointer">
+            <div
+              class="w-48 h-48 mx-auto rounded-full overflow-hidden mb-6 filter grayscale group-hover:grayscale-0 transition-all duration-700"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=1964&auto=format&fit=crop"
+                alt="Portrait of Amelia Hart"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h3 class="font-serif text-2xl mb-1">Amelia Hart</h3>
+            <p
+              class="text-xs uppercase tracking-widest text-gallery-terracotta dark:text-gallery-gold mb-2"
+            >
+              Perth
+            </p>
+            <p class="text-sm opacity-70 font-light">Abstract Painter</p>
+          </div>
+
+          <!-- Artist 2 -->
+          <div class="text-center group cursor-pointer">
+            <div
+              class="w-48 h-48 mx-auto rounded-full overflow-hidden mb-6 filter grayscale group-hover:grayscale-0 transition-all duration-700"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=1887&auto=format&fit=crop"
+                alt="Portrait of Noah Bennett"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h3 class="font-serif text-2xl mb-1">Noah Bennett</h3>
+            <p
+              class="text-xs uppercase tracking-widest text-gallery-terracotta dark:text-gallery-gold mb-2"
+            >
+              Fremantle
+            </p>
+            <p class="text-sm opacity-70 font-light">Landscape Photographer</p>
+          </div>
+
+          <!-- Artist 3 -->
+          <div class="text-center group cursor-pointer">
+            <div
+              class="w-48 h-48 mx-auto rounded-full overflow-hidden mb-6 filter grayscale group-hover:grayscale-0 transition-all duration-700"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=1887&auto=format&fit=crop"
+                alt="Portrait of Sienna Ward"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h3 class="font-serif text-2xl mb-1">Sienna Ward</h3>
+            <p
+              class="text-xs uppercase tracking-widest text-gallery-terracotta dark:text-gallery-gold mb-2"
+            >
+              Margaret River
+            </p>
+            <p class="text-sm opacity-70 font-light">Mixed Media Artist</p>
+          </div>
+
+          <!-- Artist 4 -->
+          <div class="text-center group cursor-pointer">
+            <div
+              class="w-48 h-48 mx-auto rounded-full overflow-hidden mb-6 filter grayscale group-hover:grayscale-0 transition-all duration-700"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1887&auto=format&fit=crop"
+                alt="Portrait of Daniel Yarran"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h3 class="font-serif text-2xl mb-1">Daniel Yarran</h3>
+            <p
+              class="text-xs uppercase tracking-widest text-gallery-terracotta dark:text-gallery-gold mb-2"
+            >
+              Broome
+            </p>
+            <p class="text-sm opacity-70 font-light">
+              Contemporary Indigenous Art
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Art Advisory Services -->
+    <section
+      id="advisory"
+      class="py-24 border-y border-gallery-sand dark:border-gallery-deep"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-16 items-start">
+          <div>
+            <h2 class="text-4xl md:text-5xl font-serif mb-6">
+              Private Advisory
+            </h2>
+            <p
+              class="text-lg opacity-80 font-light leading-relaxed mb-10 max-w-lg"
+            >
+              We guide private collectors, interior designers, and corporate
+              clients through the acquisition process, offering bespoke curation
+              and collection management.
+            </p>
+
+            <ul class="space-y-6">
+              <li
+                class="flex items-start border-b border-gallery-charcoal/10 dark:border-gallery-ivory/10 pb-6"
+              >
+                <span
+                  class="text-gallery-terracotta dark:text-gallery-gold mr-4 text-xl"
+                  >&mdash;</span
+                >
+                <div>
+                  <h4 class="font-serif text-xl mb-1">Artwork Acquisition</h4>
+                  <p class="opacity-70 font-light text-sm">
+                    Sourcing specific works and facilitating private sales.
+                  </p>
+                </div>
+              </li>
+              <li
+                class="flex items-start border-b border-gallery-charcoal/10 dark:border-gallery-ivory/10 pb-6"
+              >
+                <span
+                  class="text-gallery-terracotta dark:text-gallery-gold mr-4 text-xl"
+                  >&mdash;</span
+                >
+                <div>
+                  <h4 class="font-serif text-xl mb-1">Collection Planning</h4>
+                  <p class="opacity-70 font-light text-sm">
+                    Curation for homes, offices, and corporate environments.
+                  </p>
+                </div>
+              </li>
+              <li
+                class="flex items-start border-b border-gallery-charcoal/10 dark:border-gallery-ivory/10 pb-6"
+              >
+                <span
+                  class="text-gallery-terracotta dark:text-gallery-gold mr-4 text-xl"
+                  >&mdash;</span
+                >
+                <div>
+                  <h4 class="font-serif text-xl mb-1">Artist Commissions</h4>
+                  <p class="opacity-70 font-light text-sm">
+                    Liaising directly with artists for bespoke architectural
+                    pieces.
+                  </p>
+                </div>
+              </li>
+              <li class="flex items-start">
+                <span
+                  class="text-gallery-terracotta dark:text-gallery-gold mr-4 text-xl"
+                  >&mdash;</span
+                >
+                <div>
+                  <h4 class="font-serif text-xl mb-1">
+                    Logistics & Installation
+                  </h4>
+                  <p class="opacity-70 font-light text-sm">
+                    Professional framing, handling, and Australia-wide shipping.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4 h-full">
+            <div class="space-y-4 pt-12">
+              <img
+                src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?q=80&w=1742&auto=format&fit=crop"
+                alt="Detailed view of artwork texture and frame"
+                class="w-full h-64 object-cover"
+              />
+              <img
+              src="https://images.unsplash.com/photo-1566996694954-90b052c413c4?q=80&w=1740&auto=format&fit=crop"
+                alt="Collector viewing art in a gallery space"
+                class="w-full h-80 object-cover"
+              />
+            </div>
+            <div class="space-y-4">
+              <img
+                src="https://images.unsplash.com/photo-1515405295579-ba7b45403062?q=80&w=1760&auto=format&fit=crop"
+                alt="Artist working in an art studio"
+                class="w-full h-80 object-cover"
+              />
+              <img
+                src="https://images.unsplash.com/photo-1536924430914-91f9e2041b83?q=80&w=1888&auto=format&fit=crop"
+                alt="Gallery interior with sculptures and paintings"
+                class="w-full h-64 object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section
+      class="py-24 bg-gallery-charcoal text-gallery-ivory dark:bg-gallery-deep dark:text-gallery-ivory transition-colors duration-500"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl md:text-4xl font-serif mb-16">
+          Collector Perspectives
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-12">
+          <blockquote class="space-y-6">
+            <p class="font-serif text-xl italic leading-relaxed opacity-90">
+              "The advisory team helped me source a magnificent piece for our
+              new home. Their understanding of Western Australian art is
+              unparalleled."
+            </p>
+            <footer>
+              <p class="text-sm font-medium tracking-widest uppercase">
+                Claire Thompson
+              </p>
+              <p class="text-xs opacity-60">Subiaco, WA</p>
+            </footer>
+          </blockquote>
+
+          <blockquote class="space-y-6">
+            <p class="font-serif text-xl italic leading-relaxed opacity-90">
+              "Acquiring art from overseas can be daunting, but Perth Art
+              Gallery managed everything flawlessly, from framing to
+              international shipping."
+            </p>
+            <footer>
+              <p class="text-sm font-medium tracking-widest uppercase">
+                Marcus Lee
+              </p>
+              <p class="text-xs opacity-60">Singapore</p>
+            </footer>
+          </blockquote>
+
+          <blockquote class="space-y-6">
+            <p class="font-serif text-xl italic leading-relaxed opacity-90">
+              "A truly beautiful gallery space that champions incredible local
+              talent. The opening nights are always a cultural highlight of the
+              year."
+            </p>
+            <footer>
+              <p class="text-sm font-medium tracking-widest uppercase">
+                Evelyn Harper
+              </p>
+              <p class="text-xs opacity-60">Cottesloe, WA</p>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-24">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-serif mb-12 text-center">
+          Frequently Asked Questions
+        </h2>
+
+        <div class="space-y-6">
+          <details
+            class="group border-b border-gallery-charcoal/10 dark:border-gallery-ivory/10 pb-4 cursor-pointer"
+          >
+            <summary
+              class="font-serif text-xl list-none flex justify-between items-center focus:outline-none"
+            >
+              Can I buy artwork directly from the gallery?
+              <span class="text-2xl group-open:rotate-45 transition-transform"
+                >+</span
+              >
+            </summary>
+            <p class="mt-4 opacity-80 font-light leading-relaxed">
+              Yes, all available artworks can be purchased directly during your
+              visit, or securely online through our digital catalog via invoice.
+            </p>
+          </details>
+
+          <details
+            class="group border-b border-gallery-charcoal/10 dark:border-gallery-ivory/10 pb-4 cursor-pointer"
+          >
+            <summary
+              class="font-serif text-xl list-none flex justify-between items-center focus:outline-none"
+            >
+              Do you work with first-time collectors?
+              <span class="text-2xl group-open:rotate-45 transition-transform"
+                >+</span
+              >
+            </summary>
+            <p class="mt-4 opacity-80 font-light leading-relaxed">
+              Absolutely. We pride ourselves on making art accessible. Our
+              advisory team loves guiding new collectors to find pieces that
+              resonate with their personal taste and budget.
+            </p>
+          </details>
+
+          <details
+            class="group border-b border-gallery-charcoal/10 dark:border-gallery-ivory/10 pb-4 cursor-pointer"
+          >
+            <summary
+              class="font-serif text-xl list-none flex justify-between items-center focus:outline-none"
+            >
+              Can I book a private viewing?
+              <span class="text-2xl group-open:rotate-45 transition-transform"
+                >+</span
+              >
+            </summary>
+            <p class="mt-4 opacity-80 font-light leading-relaxed">
+              Yes, private viewings are available by appointment outside of
+              standard gallery hours. Please contact us to arrange a tailored
+              session in our viewing room.
+            </p>
+          </details>
+
+          <details
+            class="group border-b border-gallery-charcoal/10 dark:border-gallery-ivory/10 pb-4 cursor-pointer"
+          >
+            <summary
+              class="font-serif text-xl list-none flex justify-between items-center focus:outline-none"
+            >
+              Do you ship artwork across Australia?
+              <span class="text-2xl group-open:rotate-45 transition-transform"
+                >+</span
+              >
+            </summary>
+            <p class="mt-4 opacity-80 font-light leading-relaxed">
+              We provide fully insured, professional art courier services across
+              Australia and internationally, ensuring your piece arrives in
+              perfect condition.
+            </p>
+          </details>
+
+          <details
+            class="group border-b border-gallery-charcoal/10 dark:border-gallery-ivory/10 pb-4 cursor-pointer"
+          >
+            <summary
+              class="font-serif text-xl list-none flex justify-between items-center focus:outline-none"
+            >
+              Can businesses commission artwork?
+              <span class="text-2xl group-open:rotate-45 transition-transform"
+                >+</span
+              >
+            </summary>
+            <p class="mt-4 opacity-80 font-light leading-relaxed">
+              Yes, we regularly facilitate corporate commissions and large-scale
+              architectural pieces for foyers, hospitality venues, and
+              boardrooms.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit & Contact Section -->
+    <section id="visit" class="py-24 bg-gallery-sand dark:bg-gallery-deep">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-16">
+          <div
+            class="bg-gallery-white dark:bg-gallery-black p-10 md:p-16 shadow-xl"
+          >
+            <h2 class="text-4xl font-serif mb-8">Plan Your Visit</h2>
+
+            <div class="space-y-8 mb-12">
+              <div>
+                <p
+                  class="text-xs uppercase tracking-widest text-gallery-eucalyptus dark:text-gallery-gold mb-2"
+                >
+                  Location
+                </p>
+                <p class="font-serif text-2xl mb-1">Perth Art Gallery</p>
+                <p class="opacity-80 font-light">
+                  42 King Street<br />Perth WA 6000
+                </p>
+              </div>
+
+              <div>
+                <p
+                  class="text-xs uppercase tracking-widest text-gallery-eucalyptus dark:text-gallery-gold mb-2"
+                >
+                  Contact
+                </p>
+                <p class="opacity-80 font-light mb-1">
+                  <a href="tel:0862469088" class="hover:underline"
+                    >(08) 6246 9088</a
+                  >
+                </p>
+                <p class="opacity-80 font-light">
+                  <a
+                    href="mailto:hello@perthartgallery.com.au"
+                    class="hover:underline"
+                    >hello@perthartgallery.com.au</a
+                  >
+                </p>
+              </div>
+
+              <div>
+                <p
+                  class="text-xs uppercase tracking-widest text-gallery-eucalyptus dark:text-gallery-gold mb-2"
+                >
+                  Hours
+                </p>
+                <p class="opacity-80 font-light mb-1">Tuesday to Saturday</p>
+                <p class="font-serif text-xl">10:00 AM &ndash; 5:00 PM</p>
+                <p class="text-sm opacity-60 font-light mt-2">
+                  Sunday & Monday by private appointment.
+                </p>
+              </div>
+            </div>
+
+            <a
+              href="mailto:hello@perthartgallery.com.au"
+              class="inline-block border border-gallery-charcoal dark:border-gallery-ivory px-8 py-4 text-sm font-medium uppercase tracking-widest hover:bg-gallery-charcoal hover:text-gallery-white dark:hover:bg-gallery-ivory dark:hover:text-gallery-black transition-colors"
+              >Contact Gallery</a
+            >
+          </div>
+
+          <div class="h-full min-h-[400px]">
+            <img
+              src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2069&auto=format&fit=crop"
+              alt="Contemporary building architecture"
+              class="w-full h-full object-cover shadow-xl grayscale contrast-125"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+      class="pt-20 pb-10 border-t border-gallery-charcoal/10 dark:border-gallery-ivory/10"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+          <div class="md:col-span-2">
+            <h2 class="font-serif text-3xl mb-4">Perth Art Gallery</h2>
+            <p class="opacity-70 font-light max-w-sm">
+              Contemporary Australian art, private advisory, and curated
+              exhibitions in the heart of Western Australia.
+            </p>
+          </div>
+
+          <div>
+            <p class="text-xs uppercase tracking-widest font-semibold mb-6">
+              Explore
+            </p>
+            <ul class="space-y-3 opacity-80 font-light">
+              <li>
+                <a href="#collection" class="hover:underline">Collection</a>
+              </li>
+              <li><a href="#artists" class="hover:underline">Artists</a></li>
+              <li>
+                <a href="#exhibitions" class="hover:underline">Exhibitions</a>
+              </li>
+              <li><a href="#advisory" class="hover:underline">Advisory</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <p class="text-xs uppercase tracking-widest font-semibold mb-6">
+              Connect
+            </p>
+            <ul class="space-y-3 opacity-80 font-light">
+              <li><a href="#" class="hover:underline">Instagram</a></li>
+              <li><a href="#" class="hover:underline">Facebook</a></li>
+              <li><a href="#" class="hover:underline">LinkedIn</a></li>
+              <li><a href="#" class="hover:underline">Newsletter</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div
+          class="border-t border-gallery-charcoal/10 dark:border-gallery-ivory/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs opacity-60 font-light"
+        >
+          <p>&copy; 2026 Perth Art Gallery. All rights reserved.</p>
+          <span data-fws-slot="fws.byline"
+            >Template by kirantikoo &middot; made with FreeWebStore</span
+          >
+        </div>
+      </div>
+    </footer>
+    </div>
+    </div>
+  </body>
+</html>
