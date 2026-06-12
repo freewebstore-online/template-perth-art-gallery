@@ -1,0 +1,10 @@
+{
+  "v": 1,
+  "slug": "perth-art-gallery",
+  "category": "arts.gallery",
+  "slot_schema_version": 1,
+  "author": {
+    "handle": "kirantikoo"
+  },
+  "license": "MIT"
+}
